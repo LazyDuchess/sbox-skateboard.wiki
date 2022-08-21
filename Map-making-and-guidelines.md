@@ -1,3 +1,5 @@
+# General
+
 Add lazyduchess.skateboard to the list of supported games to have your map show up.
 
 # Tags
