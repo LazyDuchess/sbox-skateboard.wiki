@@ -1,3 +1,5 @@
+Add lazyduchess.skateboard to the list of supported games to have your map show up.
+
 # Tags
 
 * "vert" - For transition - quarter pipes, pools, etc. Makes skater stick to it when airing off. Also makes it skateable regardless of steepness.
