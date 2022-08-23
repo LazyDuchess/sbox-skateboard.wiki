@@ -15,7 +15,7 @@ Add lazyduchess.skateboard to the list of supported games to have your map show 
 
 # Entities
 
-* "grind_path" - Grindable path. Displays as a bezier path in hammer, but functionally is completely linear.
+* "grind_path" - Grindable path. Always linear, change the path type in hammer to better represent it.
 ![image](https://user-images.githubusercontent.com/42678262/186267587-a1b862a4-ad83-4af9-9b15-a9f95a55a5ce.png)
 > Grindable path along the edges of a bowl.
 
